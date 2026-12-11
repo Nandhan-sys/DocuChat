@@ -1,0 +1,14 @@
+# Build & IDE outputs
+target/
+out/
+.idea/
+*.iml
+
+# Temporary uploaded PDFs
+uploads/
+
+# Local backup created before web migration
+backup/
+
+# Environment files
+.env
